@@ -30,6 +30,7 @@
 - CRUD for Users
 - CRUD for Customer Data
 - CRUD for Orders
+- Enforce user authentication
 
 # Rep Client
 - Authentication: login
