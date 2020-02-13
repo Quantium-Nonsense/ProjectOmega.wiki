@@ -1,6 +1,5 @@
 # Requirements
 ## Milestone 1
-# Administrative Client
 - Accomodate for 2 roles: Super Admin and Admin
     - Be able to CRUD Roles
 - Be able to Set and View permissions
