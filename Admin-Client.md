@@ -40,5 +40,3 @@
 | Customer            | ✓      | ✓    | ✓      | ✓      | ✓         |
 | Orders              | ✓      | ✓    | ✓      | ✓      |           |
 | Access Admin Client |        |      |        |        |           |
-
-## Backend
